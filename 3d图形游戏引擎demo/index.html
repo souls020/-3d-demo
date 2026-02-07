@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini3D Engine - 3D 图形游戏引擎</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 加载界面 -->
+  <div id="loading">
+    <h1>Mini3D Engine</h1>
+    <div class="loader"></div>
+  </div>
+
+  <!-- WebGL 画布 -->
+  <canvas id="glCanvas"></canvas>
+
+  <!-- HUD 信息 -->
+  <div id="hud">
+    <div id="stats">
+      <span class="label">FPS: </span><span class="fps" id="fps">0</span><br>
+      <span class="label">DrawCalls: </span><span class="value" id="drawcalls">0</span><br>
+      <span class="label">Triangles: </span><span class="value" id="triangles">0</span><br>
+      <span class="label">Objects: </span><span class="value" id="objects">0</span>
+    </div>
+  </div>
+
+  <!-- 引擎标题 -->
+  <div id="engine-title">
+    <h1>Mini3D Engine</h1>
+    <p>WebGL 2.0 | ES6 Modules</p>
+  </div>
+
+  <!-- 控制提示 -->
+  <div id="controls-panel">
+    <kbd>鼠标左键拖拽</kbd> 旋转相机 &nbsp;|&nbsp;
+    <kbd>滚轮</kbd> 缩放 &nbsp;|&nbsp;
+    <kbd>鼠标右键拖拽</kbd> 平移 &nbsp;|&nbsp;
+    <kbd>R</kbd> 重置相机 &nbsp;|&nbsp;
+    <kbd>Space</kbd> 暂停/继续动画
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
